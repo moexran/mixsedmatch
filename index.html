@@ -40,9 +40,7 @@ button{cursor:pointer}
 .moex-menu a{padding:14px 20px;border-top:1px solid var(--moex-line);color:var(--moex-ink);text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
 .moex-menu a:hover{background:var(--moex-blush)}
 .moex-menu #moex-favlink{color:var(--moex-pink)}
-.moex-navcta{margin-left:auto;padding:9px 14px;border:2px solid var(--moex-bd);background:var(--moex-pink);color:var(--moex-onpink);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:3px 3px 0 var(--moex-sh);white-space:nowrap}
-.moex-navcta:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--moex-sh)}
-.moex-burger{flex:none;width:42px;height:42px;padding:0;border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);display:grid;place-content:center;gap:5px}
+.moex-burger{margin-left:auto;flex:none;width:42px;height:42px;padding:0;border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);display:grid;place-content:center;gap:5px}
 .moex-burger span{display:block;width:18px;height:2px;background:currentColor;transition:transform .25s,opacity .2s}
 .moex-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .moex-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
@@ -308,7 +306,6 @@ section[id]{scroll-margin-top:76px}
       <a href="#moex-after" id="moex-afterlink">Afterword</a>
       <a href="#moex-bots" id="moex-favlink">♥ Saved (0)</a>
     </nav>
-    <button class="moex-navcta" type="button" data-go="swipe">♥ Swipe mode</button>
     <button class="moex-burger" id="moex-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="moex-menu"><span></span><span></span><span></span></button>
   </div>
 </header>

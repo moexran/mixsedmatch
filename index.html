@@ -12,204 +12,228 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 90C8 60 4 32 23 19c12-8 24-1 27 9 3-10 15-17 27-9 19 13 15 41-27 71z' fill='%23e8588d' stroke='%238f2552' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M26 30c4-6 11-6 15-1' fill='none' stroke='white' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito:wght@400;600;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&display=swap" rel="stylesheet">
 <style>
-:root{--moex-bg:#fff8fb;--moex-paper:#ffffff;--moex-blush:#ffd9e6;--moex-pink:#e8588d;--moex-rose:#b83a6b;--moex-ink:#241520;--moex-soft:#7a5a6b;--moex-line:#f1c3d4;--moex-shadow:0 8px 24px rgba(184,58,107,.15)}
-:root[data-theme="dark"]{--moex-bg:#150d14;--moex-paper:#231620;--moex-blush:#3a2030;--moex-pink:#ff7aa9;--moex-rose:#ffa3c4;--moex-ink:#fbeaf1;--moex-soft:#c9a3b5;--moex-line:#4a2c3d;--moex-shadow:0 8px 24px rgba(0,0,0,.5)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--moex-bg:#150d14;--moex-paper:#231620;--moex-blush:#3a2030;--moex-pink:#ff7aa9;--moex-rose:#ffa3c4;--moex-ink:#fbeaf1;--moex-soft:#c9a3b5;--moex-line:#4a2c3d;--moex-shadow:0 8px 24px rgba(0,0,0,.5)}}
-:root{--moex-hdbg:linear-gradient(135deg,#c2457a,#8f2552);--moex-hdtext:#fff4f8;--moex-hdsoft:#ffd9e6;--moex-hdline:#ffd9e6;--moex-tkbg:#ffd9e6;--moex-tktext:#8f2552}
-:root[data-theme="dark"]{--moex-hdbg:linear-gradient(135deg,#3d1a2e,#26121e);--moex-hdtext:#fbeaf1;--moex-hdsoft:#c9a3b5;--moex-hdline:#ff7aa9;--moex-tkbg:#3a2030;--moex-tktext:#ffa3c4}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--moex-hdbg:linear-gradient(135deg,#3d1a2e,#26121e);--moex-hdtext:#fbeaf1;--moex-hdsoft:#c9a3b5;--moex-hdline:#ff7aa9;--moex-tkbg:#3a2030;--moex-tktext:#ffa3c4}}
+:root{--moex-bg:#f5ede1;--moex-paper:#fffdf8;--moex-blush:#fbd5e0;--moex-pink:#e5266f;--moex-rose:#8c1c47;--moex-ink:#240f1a;--moex-soft:#6e5260;--moex-line:#dcc7bb;--moex-bd:#240f1a;--moex-sh:#240f1a;--moex-onpink:#fff;--moex-shadow:4px 4px 0 var(--moex-sh);--moex-hdbg:#240f1a;--moex-hdtext:#fff1e6;--moex-hdline:#e5266f;--sheet:#fffbf0;--sheet-ink:#2b1620;--sheet-rose:#8c1c47}
+:root[data-theme="dark"]{--moex-bg:#140b12;--moex-paper:#211420;--moex-blush:#34192a;--moex-pink:#ff5c97;--moex-rose:#ff9fc0;--moex-ink:#fbeaf1;--moex-soft:#c9a3b5;--moex-line:#4a2c3d;--moex-bd:#7a4a62;--moex-sh:#ff5c97;--moex-onpink:#1a0a12;--moex-hdbg:#0c060b;--moex-hdtext:#fbeaf1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--moex-bg:#140b12;--moex-paper:#211420;--moex-blush:#34192a;--moex-pink:#ff5c97;--moex-rose:#ff9fc0;--moex-ink:#fbeaf1;--moex-soft:#c9a3b5;--moex-line:#4a2c3d;--moex-bd:#7a4a62;--moex-sh:#ff5c97;--moex-onpink:#1a0a12;--moex-hdbg:#0c060b;--moex-hdtext:#fbeaf1}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--moex-bg);color:var(--moex-ink);font-family:"Nunito",system-ui,sans-serif;line-height:1.6;background-image:radial-gradient(var(--moex-line) 1.2px,transparent 1.2px);background-size:26px 26px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--moex-bg);color:var(--moex-ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.6}
 a{color:var(--moex-rose)}
-button{font:inherit;color:inherit;cursor:pointer}
+button,input,select{font:inherit;color:inherit;border-radius:0}
+button{cursor:pointer}
 :focus-visible{outline:3px solid var(--moex-pink);outline-offset:2px}
 .moex-wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-
-/* header */
-.moex-header{position:relative;overflow:hidden;background:var(--moex-hdbg);padding:20px 0 30px;text-align:center}
-.moex-header .moex-wrap{position:relative;z-index:1}
-/* little row of hearts along the bottom edge, like lace on the cover of a book */
-.moex-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;z-index:1;pointer-events:none;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='14' viewBox='0 0 26 14'%3E%3Cpath d='M13 12C5 7 4 4 6.500 2.300 9 .8 12 2.800 13 5 14 2.800 17 .8 19.500 2.300 22 4 21 7 13 12z' fill='white'/%3E%3C/svg%3E") repeat-x center bottom/26px 14px}
-.moex-eyebrow{margin:0 0 4px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:800;color:var(--moex-hdsoft)}
-.moex-searchrow{display:flex;align-items:center;gap:10px;max-width:590px;margin:0 auto}
-.moex-title{margin:0;line-height:1;text-align:center;color:var(--moex-hdtext)}
-.moex-t1{display:block;font-family:"Pinyon Script","Cormorant Garamond",cursive;font-weight:400;font-size:clamp(1.7rem,6.5vw,2.8rem);color:var(--moex-hdsoft);transform:rotate(-3deg);margin-bottom:-.12em;text-shadow:0 2px 0 rgba(0,0,0,.18)}
-.moex-t2{display:block;font-family:"Cormorant Garamond",serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(1.5rem,6.5vw,3.3rem);text-shadow:0 1px 0 var(--moex-hdsoft),0 3px 0 rgba(0,0,0,.2),0 7px 14px rgba(0,0,0,.25)}
-.moex-flourish{display:block;width:min(260px,70%);height:auto;margin:8px auto 4px;color:var(--moex-hdsoft)}
-.moex-tagline{margin:4px 0 14px;color:var(--moex-hdsoft);font-style:italic}
-.moex-search{display:flex;flex:1;min-width:0;border:2px solid var(--moex-hdline);border-radius:999px;overflow:hidden;background:var(--moex-paper)}
-.moex-search input{flex:1;min-width:0;border:0;background:transparent;color:var(--moex-ink);padding:11px 18px;font:inherit}
-.moex-search input:focus{outline:none}
-.moex-search:focus-within{box-shadow:0 0 0 3px var(--moex-blush)}
-.moex-search span{padding:11px 16px;color:var(--moex-pink)}
-/* burger menu */
-.moex-burger{flex:none;width:46px;height:46px;padding:0;border-radius:50%;border:2px solid var(--moex-hdline);background:rgba(255,255,255,.14);color:var(--moex-hdtext);display:grid;place-content:center;gap:5px;transition:background .2s}
-.moex-burger:hover{background:rgba(255,255,255,.3)}
-.moex-burger span{display:block;width:20px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s,opacity .2s}
-.moex-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
-.moex-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.moex-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-.moex-menu{display:none;justify-content:center;flex-wrap:wrap;gap:8px;max-width:620px;margin:14px auto 0;padding:12px;border-radius:20px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3)}
-.moex-menu.moex-show{display:flex;animation:moex-drop .25s ease-out}
-.moex-menu a{padding:7px 16px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:var(--moex-hdtext);font-weight:800;font-size:.95rem;text-decoration:none;transition:background .2s,color .2s}
-.moex-menu a:hover{background:var(--moex-paper);color:var(--moex-rose)}
-
-/* banner + lore */
-.moex-banner{margin:20px 0;border:2px solid var(--moex-pink);border-radius:18px;overflow:hidden;box-shadow:var(--moex-shadow);min-height:110px;background:linear-gradient(135deg,var(--moex-blush),var(--moex-pink));display:grid;place-items:center}
-.moex-banner img{display:block;width:100%;height:auto}
-.moex-banner b{font-family:"Cormorant Garamond",serif;font-size:1.6rem;color:#fff;text-align:center;padding:8px}
-.moex-banner.moex-has{display:block;min-height:0}
-.moex-banner.moex-has b{display:none}
-.moex-box{background:var(--moex-paper);border:2px solid var(--moex-line);border-radius:18px;padding:18px 20px;box-shadow:var(--moex-shadow);max-height:280px;overflow-y:auto}
-.moex-box h2{font-family:"Cormorant Garamond",serif;margin:0 0 8px;color:var(--moex-rose);font-size:1.8rem}
-.moex-box p{margin:0 0 .8em}
-.moex-sect{font-family:"Cormorant Garamond",serif;font-size:clamp(1.2rem,4.6vw,1.65rem);margin:0 0 10px;color:var(--moex-rose);line-height:1.2}
-#moex-join .moex-box{max-height:360px}
-/* dropdowns (lore / opposites attract / how to join) */
-.moex-dropsect{margin:0 0 14px}
-.moex-drop{background:var(--moex-paper);border:2px solid var(--moex-line);border-radius:18px;box-shadow:var(--moex-shadow);overflow:hidden;transition:border-color .2s}
-.moex-drop[open]{border-color:var(--moex-pink)}
-.moex-drop summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px 12px 20px;cursor:pointer;list-style:none;user-select:none;-webkit-tap-highlight-color:transparent}
-.moex-drop summary::-webkit-details-marker{display:none}
-.moex-drop summary::marker{content:""}
-.moex-drop summary:focus-visible{outline-offset:-5px}
-.moex-drop .moex-sect{margin:0;transition:color .2s}
-.moex-drop summary:hover .moex-sect{color:var(--moex-pink)}
-@media(max-width:520px){.moex-drop summary{padding:10px 12px 10px 16px;gap:8px}.moex-chev{width:32px;height:32px;font-size:1rem}}
-/* heart arrow: tip points right when closed, down when open */
-.moex-chev{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--moex-blush);color:var(--moex-pink);font-size:1.2rem;line-height:1;transform:rotate(-90deg);transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .2s,color .2s}
-.moex-drop summary:hover .moex-chev{background:var(--moex-pink);color:#fff}
-.moex-drop[open] .moex-chev{transform:rotate(0);background:var(--moex-pink);color:#fff}
-.moex-drop .moex-box{border:0;border-top:2px dashed var(--moex-line);border-radius:0;box-shadow:none;animation:moex-drop .25s ease-out}
 @keyframes moex-drop{from{opacity:0;transform:translateY(-6px)}}
-.moex-box li{margin:0 0 .35em}
-.moex-quick{margin:0 0 22px}
-.moex-fill{background:var(--moex-pink);color:#fff}
-.moex-fill:hover{background:var(--moex-rose)}
-.moex-box ul{margin:4px 0 0;padding-left:1.2em}
+@keyframes moex-beat{50%{transform:scale(1.2)}}
+
+/* nav */
+.moex-nav{position:sticky;top:0;z-index:45;background:var(--moex-paper);border-bottom:2px solid var(--moex-bd)}
+.moex-navin{display:flex;align-items:center;gap:14px;height:60px}
+.moex-logo{display:flex;align-items:center;gap:9px;font-family:"Fraunces",serif;font-weight:800;font-size:1.25rem;color:var(--moex-ink);text-decoration:none;white-space:nowrap}
+.moex-logo i{display:grid;place-items:center;width:28px;height:28px;background:var(--moex-pink);color:var(--moex-onpink);font-style:normal;font-size:.9rem}
+.moex-logo em{font-weight:500}
+.moex-menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--moex-paper);border-bottom:2px solid var(--moex-bd)}
+.moex-menu.moex-show{display:flex;animation:moex-drop .25s ease-out}
+.moex-menu a{padding:14px 20px;border-top:1px solid var(--moex-line);color:var(--moex-ink);text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+.moex-menu a:hover{background:var(--moex-blush)}
+.moex-menu #moex-favlink{color:var(--moex-pink)}
+.moex-navcta{margin-left:auto;padding:9px 14px;border:2px solid var(--moex-bd);background:var(--moex-pink);color:var(--moex-onpink);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;box-shadow:3px 3px 0 var(--moex-sh);white-space:nowrap}
+.moex-navcta:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--moex-sh)}
+.moex-burger{flex:none;width:42px;height:42px;padding:0;border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);display:grid;place-content:center;gap:5px}
+.moex-burger span{display:block;width:18px;height:2px;background:currentColor;transition:transform .25s,opacity .2s}
+.moex-burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.moex-burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.moex-burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(min-width:900px){.moex-burger{display:none}.moex-menu,.moex-menu.moex-show{display:flex;position:static;flex:1;flex-direction:row;gap:2px;border:0;background:none;animation:none}.moex-menu a{padding:8px 11px;border:0;font-size:.74rem}.moex-menu a:hover{background:none;box-shadow:inset 0 -3px var(--moex-pink)}}
+
+/* hero */
+.moex-hero{background:var(--moex-blush);border-bottom:2px solid var(--moex-bd)}
+.moex-heroin{display:grid;gap:30px;padding-top:34px;padding-bottom:42px;align-items:center}
+@media(min-width:900px){.moex-heroin{grid-template-columns:1.05fr .95fr;gap:56px;padding-top:56px;padding-bottom:66px}}
+.moex-eyebrow{display:inline-block;margin:0 0 16px;padding:4px 10px;background:var(--moex-ink);color:var(--moex-bg);font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.moex-title{margin:0 0 12px;font-family:"Fraunces",serif;font-weight:800;font-size:clamp(2.8rem,10vw,5.4rem);line-height:.92;letter-spacing:-.025em}
+.moex-title em{display:block;font-weight:500;color:var(--moex-pink)}
+.moex-tagline{margin:0 0 22px;font-size:1.15rem;max-width:32ch}
+.moex-heroact{display:flex;flex-wrap:wrap;gap:12px}
+.moex-banner{display:grid;place-items:center;min-height:170px;background:var(--moex-pink);border:2px solid var(--moex-bd);box-shadow:8px 8px 0 var(--moex-ink)}
+.moex-banner b{font-family:"Fraunces",serif;font-size:2rem;color:var(--moex-onpink);padding:10px;text-align:center}
+.moex-banner img{display:block;width:100%;height:auto}
+.moex-banner.moex-has{display:block;min-height:0;padding:8px;background:var(--moex-paper)}
+.moex-banner.moex-has b{display:none}
+@media(min-width:900px){.moex-banner{transform:rotate(1.5deg)}}
+.moex-deadline{display:none;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 20px;padding:8px 14px;background:var(--moex-ink);color:var(--moex-bg);font-weight:700;font-size:.9rem;max-width:100%}
+.moex-deadline.moex-on{display:inline-flex}
+.moex-dnum{font-family:"Fraunces",serif;font-size:1.9rem;line-height:1;color:var(--moex-pink)}
+.moex-stats{display:flex;margin:26px 0 0;border:2px solid var(--moex-bd);background:var(--moex-paper);width:max-content;max-width:100%}
+.moex-stat{padding:8px 18px;border-right:2px solid var(--moex-bd);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;color:var(--moex-soft)}
+.moex-stat:last-child{border:0}
+.moex-stat br{display:none}
+.moex-stat b{display:block;font-family:"Fraunces",serif;font-size:1.9rem;letter-spacing:0;color:var(--moex-ink)}
+.moex-stat:last-child b{color:var(--moex-pink)}
+@media(max-width:420px){.moex-stat{padding:8px 11px}}
+
+/* ticker */
+.moex-ticker{overflow:hidden;background:var(--moex-ink);color:var(--moex-bg);border-bottom:2px solid var(--moex-bd)}
+.moex-track{display:flex;width:max-content;animation:moex-tick 30s linear infinite}
+.moex-track span{white-space:pre;padding:7px 0;font-weight:700;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+@keyframes moex-tick{to{transform:translateX(-50%)}}
+.moex-main{padding-top:48px}
+section[id]{scroll-margin-top:76px}
 
 /* buttons */
-.moex-cta{text-align:center;margin:24px 0 8px}
-.moex-big{display:block;width:100%;max-width:560px;margin:0 auto 12px;padding:18px;border-radius:999px;background:linear-gradient(135deg,var(--moex-pink),var(--moex-rose));color:#fff;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:clamp(1.5rem,5vw,2.1rem);text-decoration:none;box-shadow:var(--moex-shadow);transition:transform .2s}
-.moex-big:hover{transform:scale(1.03)}
-.moex-pair{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.moex-btn{flex:1 1 150px;max-width:270px;padding:11px 16px;border-radius:999px;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font-weight:800;text-decoration:none;text-align:center}
-.moex-btn:hover{background:var(--moex-pink);color:#fff}
-.moex-code{position:relative;margin:0 0 .8em}
-.moex-code pre{margin:0;padding:44px 16px 14px;background:var(--moex-bg);border:2px dashed var(--moex-line);border-radius:12px;overflow:auto;max-height:180px;font:.85rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--moex-ink);white-space:pre}
-.moex-copy{position:absolute;top:8px;right:8px;z-index:1;padding:5px 14px;border-radius:999px;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font:inherit;font-weight:800;font-size:.85rem;cursor:pointer}
-.moex-copy:hover{background:var(--moex-pink);color:#fff}
+.moex-btn{display:inline-block;padding:11px 18px;border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;text-align:center;box-shadow:3px 3px 0 var(--moex-sh);transition:transform .15s,box-shadow .15s,background .15s}
+.moex-btn:hover{background:var(--moex-pink);color:var(--moex-onpink);transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--moex-sh)}
+.moex-fill{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-fill:hover{background:var(--moex-ink);color:var(--moex-bg)}
+.moex-lg{padding:16px 26px;font-size:.92rem}
+.moex-draw{padding:12px 22px;border:2px solid var(--moex-bd);background:var(--moex-pink);color:var(--moex-onpink);font-weight:800;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase}
+.moex-draw:hover{background:var(--moex-ink);color:var(--moex-bg)}
+.moex-cta{margin:0 0 48px;text-align:center}
+.moex-big{display:block;margin:0 0 14px;padding:20px;background:var(--moex-ink);color:var(--moex-bg);font-family:"Fraunces",serif;font-weight:800;font-size:clamp(1.6rem,5vw,2.6rem);letter-spacing:-.01em;text-decoration:none;transition:background .15s}
+.moex-big:hover{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-pair{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.moex-pair .moex-btn{flex:1 1 160px;max-width:280px}
 
-/* categories */
-.moex-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:34px 0 12px}
-.moex-bar h2{font-family:"Cormorant Garamond",serif;font-size:2rem;margin:0;color:var(--moex-rose)}
-.moex-draw{background:var(--moex-ink);color:var(--moex-bg);border:0;border-radius:999px;padding:8px 16px;font-weight:800}
-.moex-draw:hover{background:var(--moex-pink);color:#fff}
-.moex-cats{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
-.moex-cat{flex:none;padding:7px 16px;border-radius:999px;border:2px solid var(--moex-line);background:var(--moex-paper);font-weight:800}
-.moex-cat[aria-pressed="true"]{background:var(--moex-pink);border-color:var(--moex-pink);color:#fff}
-.moex-count{color:var(--moex-soft);margin:0 0 12px;font-size:.9rem}
+/* paper: lore / opposites / join */
+.moex-paper{position:relative;margin:0 0 56px}
+.moex-paper::after{content:"";position:absolute;top:34px;right:34px;width:110px;height:28px;background:rgba(229,38,111,.38);transform:rotate(3deg);z-index:2;pointer-events:none}
+.moex-tabs{display:flex;align-items:flex-end;gap:4px;margin:0 0 -2px;padding:0 10px;overflow-x:auto;position:relative;z-index:1}
+.moex-tab{flex:none;padding:10px 18px;border:2px solid var(--moex-bd);border-bottom:0;background:var(--moex-blush);color:var(--moex-ink);font-weight:800;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase}
+.moex-tab:hover{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-tab[aria-selected="true"]{padding-top:15px;background:var(--sheet);color:#240f1a}
+.moex-sheet{position:relative;padding:22px 28px 26px 68px;background:var(--sheet);background-image:repeating-linear-gradient(transparent 0 27px,rgba(140,28,71,.13) 27px 28px);color:var(--sheet-ink);border:2px solid var(--moex-bd);box-shadow:var(--moex-shadow);font-size:1rem;line-height:28px;max-height:min(440px,65vh);overflow-y:auto;overscroll-behavior:contain;background-attachment:local;scrollbar-width:thin;scrollbar-color:var(--moex-pink) transparent}
+.moex-sheet::before{content:"";position:absolute;top:0;bottom:0;left:46px;width:2px;background:rgba(229,38,111,.45)}
+#moex-bots{margin-bottom:56px}
+.moex-pane{display:none}
+.moex-pane.moex-on{display:block;animation:moex-drop .25s ease-out}
+.moex-sheet .moex-sect{margin:0;font-family:"Fraunces",serif;font-weight:800;font-size:1.9rem;line-height:56px;color:var(--sheet-rose)}
+.moex-sheet p{margin:0 0 28px}
+.moex-sheet ul,.moex-sheet ol{margin:0 0 28px;padding-left:1.4em}
+.moex-sheet li{margin:0}
+.moex-sheet a{color:var(--sheet-rose)}
+.moex-sheet .moex-btn,.moex-sheet .moex-copy{border-color:#240f1a;box-shadow:3px 3px 0 #240f1a}
+.moex-sheet .moex-btn{background:#fffdf8;color:#240f1a}
+.moex-sheet .moex-btn:hover{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-code{position:relative;margin:0 0 28px}
+.moex-code pre{margin:0;padding:46px 14px 12px;background:#fff;border:2px dashed #cdb7a6;overflow:auto;max-height:180px;font:.85rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--sheet-ink);white-space:pre}
+.moex-copy{position:absolute;top:8px;right:8px;z-index:1;padding:5px 12px;border:2px solid #240f1a;background:var(--moex-pink);color:var(--moex-onpink);font-weight:800;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:640px){.moex-sheet{padding:16px 16px 22px}.moex-sheet::before,.moex-paper::after{display:none}.moex-sheet .moex-sect{font-size:1.6rem}}
 
-/* cards */
-.moex-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:640px){.moex-grid{grid-template-columns:repeat(4,1fr);gap:16px}}
+/* matches */
+.moex-bar{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 14px;margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid var(--moex-bd)}
+.moex-bar h2{margin:0;font-family:"Fraunces",serif;font-weight:800;font-size:clamp(2rem,7vw,3rem);line-height:1;letter-spacing:-.02em}
+.moex-count{margin:0;font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--moex-soft)}
+.moex-actions{display:grid;gap:14px;margin:0 0 24px}
+@media(min-width:760px){.moex-actions{grid-template-columns:2fr 1fr}}
+.moex-act{display:flex;align-items:center;gap:16px;padding:18px 20px;border:2px solid var(--moex-bd);box-shadow:var(--moex-shadow);text-align:left;transition:transform .15s,box-shadow .15s}
+.moex-act:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--moex-sh)}
+.moex-act .ic{flex:none;font-size:2.2rem;line-height:1}
+.moex-act b{display:block;font-family:"Fraunces",serif;font-size:1.6rem;line-height:1.1}
+.moex-act small{display:block;margin-top:3px;font-size:.88rem;line-height:1.35;opacity:.9}
+.moex-act .go{margin-left:auto;font-size:1.6rem;font-weight:800}
+.moex-act-main{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-act-main .ic{animation:moex-beat 1.6s ease-in-out infinite}
+.moex-act-main .kick{display:block;margin-bottom:3px;font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.moex-act-alt{background:var(--moex-paper);color:var(--moex-ink)}
+.moex-filters{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0 0 12px;padding:12px;background:var(--moex-paper);border:2px solid var(--moex-bd)}
+.moex-search{display:flex;flex:1 1 240px;border:2px solid var(--moex-bd);background:var(--moex-bg)}
+.moex-search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 12px}
+.moex-search input:focus{outline:none}
+.moex-search:focus-within{box-shadow:3px 3px 0 var(--moex-pink)}
+.moex-search span{padding:10px 12px;color:var(--moex-pink)}
+.moex-filters label{display:flex;align-items:center;gap:8px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.moex-filters select{padding:10px;border:2px solid var(--moex-bd);background:var(--moex-bg);font-size:.9rem;font-weight:500;letter-spacing:0;text-transform:none;max-width:52vw}
+.moex-cats{display:flex;overflow-x:auto;margin:0 0 20px;border:2px solid var(--moex-bd);background:var(--moex-paper);scrollbar-width:thin}
+.moex-cat{flex:none;padding:10px 16px;border:0;border-right:2px solid var(--moex-bd);background:transparent;font-weight:800;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase}
+.moex-cat:last-child{border:0}
+.moex-cat:hover{background:var(--moex-blush)}
+.moex-cat[aria-pressed="true"]{background:var(--moex-pink);color:var(--moex-onpink)}
+
+/* profile cards */
+.moex-grid{--moex-rows:3;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:4px 8px 12px 4px;margin:0 -4px;scrollbar-width:thin;scrollbar-color:var(--moex-pink) transparent}
+@media(min-width:640px){.moex-grid{grid-template-columns:repeat(4,1fr);gap:20px}}
 @media(min-width:1000px){.moex-grid{grid-template-columns:repeat(6,1fr)}}
-/* scrollable matches area: height is set in JS to --moex-rows rows */
-.moex-grid{--moex-rows:3;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:6px 6px 10px;margin:0 -6px;scrollbar-width:thin;scrollbar-color:var(--moex-pink) transparent;-webkit-overflow-scrolling:touch}
-.moex-grid::-webkit-scrollbar{width:8px}.moex-grid::-webkit-scrollbar-thumb{background:var(--moex-pink);border-radius:999px}.moex-grid::-webkit-scrollbar-track{background:transparent}
-.moex-card{position:relative;border-radius:18px;overflow:hidden;border:3px solid var(--moex-paper);box-shadow:var(--moex-shadow);aspect-ratio:2/3;background:var(--moex-blush);transition:transform .2s}
-.moex-card:hover{transform:translateY(-4px) rotate(-.6deg)}
-.moex-open{position:absolute;inset:0;width:100%;border:0;padding:0;background:none;text-align:left}
-.moex-open img{width:100%;height:100%;object-fit:cover;display:block}
-.moex-ph{width:100%;height:100%;display:grid;place-items:center;font-size:3rem;background:linear-gradient(160deg,var(--moex-blush),var(--moex-pink));color:#fff}
-.moex-info{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 10px;background:linear-gradient(transparent,rgba(20,8,16,.88));color:#fff}
-.moex-info h3{margin:0;font-family:"Cormorant Garamond",serif;font-size:1.3rem;line-height:1.15}
-.moex-cr{display:block;font-size:.8rem;font-weight:800;color:var(--moex-blush);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.moex-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
-.moex-tag{font-size:.65rem;font-weight:800;padding:1px 8px;border-radius:999px;background:rgba(255,255,255,.22);backdrop-filter:blur(3px)}
-.moex-heart{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:var(--moex-pink);font-size:1.2rem;line-height:1;display:grid;place-items:center}
-.moex-heart[aria-pressed="true"]{background:var(--moex-pink);color:#fff}
-.moex-empty{grid-column:1/-1;text-align:center;padding:40px 10px;color:var(--moex-soft)}
+@media(max-width:639px){.moex-grid{max-height:none!important;overflow:visible;overscroll-behavior:auto;margin:0}}
+.moex-card{position:relative;background:var(--moex-paper);border:2px solid var(--moex-bd);box-shadow:var(--moex-shadow);transition:transform .15s,box-shadow .15s}
+.moex-card:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--moex-pink)}
+.moex-open{display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.moex-open img,.moex-open .moex-ph{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.moex-ph{display:grid;place-items:center;font-size:3rem;background:var(--moex-blush);color:var(--moex-pink)}
+.moex-card .moex-info{padding:10px 10px 12px;border-top:2px solid var(--moex-bd)}
+.moex-info h3{margin:0;font-family:"Fraunces",serif;font-weight:700;font-size:1.1rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.moex-cr{display:block;font-size:.76rem;color:var(--moex-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.moex-fit{display:block;margin-top:6px;font-size:.62rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--moex-pink);white-space:nowrap}
+.moex-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.moex-tag{padding:2px 6px;border:1px solid currentColor;font-size:.6rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.moex-card .moex-tags{flex-wrap:nowrap;overflow:hidden}
+.moex-card .moex-tag:nth-child(n+3){display:none}
+.moex-heart{position:absolute;top:8px;right:8px;z-index:2;width:36px;height:36px;border:2px solid #240f1a;background:#fffdf8;color:var(--moex-pink);font-size:1.15rem;line-height:1;display:grid;place-items:center}
+.moex-heart[aria-pressed="true"]{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-new{position:absolute;top:8px;left:8px;z-index:2;padding:2px 8px;background:#240f1a;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.moex-empty{grid-column:1/-1;padding:40px 10px;text-align:center;color:var(--moex-soft)}
 
-/* mobile: no nested scroller, the page itself scrolls so touch never gets trapped */
-@media(max-width:639px){.moex-grid{max-height:none!important;overflow:visible;overscroll-behavior:auto;padding:6px;margin:0}}
-
+/* swipe / modal / extras (reused from the original, corners squared in the build) */
 /* modal */
 .moex-modal{position:fixed;inset:0;z-index:50;background:rgba(20,8,16,.7);display:none;align-items:center;justify-content:center;padding:14px}
 .moex-modal.moex-on{display:flex}
-.moex-dialog{position:relative;display:flex;width:100%;max-width:700px;max-height:90vh;background:var(--moex-paper);border:3px solid var(--moex-pink);border-radius:22px;overflow:hidden;animation:moex-pop .22s ease-out}
+.moex-dialog{position:relative;display:flex;width:100%;max-width:700px;max-height:90vh;background:var(--moex-paper);border:3px solid var(--moex-pink);overflow:hidden;animation:moex-pop .22s ease-out}
 @keyframes moex-pop{from{transform:scale(.92);opacity:0}}
 .moex-mimg{flex:0 0 42%;background:var(--moex-blush)}
 .moex-mimg img,.moex-mimg .moex-ph{width:100%;height:100%;object-fit:cover}
 .moex-mbody{flex:1;min-width:0;padding:20px;overflow-y:auto}
-.moex-mbody h3{font-family:"Cormorant Garamond",serif;font-size:2rem;margin:0;line-height:1.1;color:var(--moex-rose)}
+.moex-mbody h3{font-family:"Fraunces",serif;font-size:2rem;margin:0;line-height:1.1;color:var(--moex-rose)}
 .moex-mbody .moex-tag{background:var(--moex-blush);color:var(--moex-rose);font-size:.75rem;padding:2px 10px}
 .moex-by{margin:6px 0 10px;font-weight:700}
 .moex-desc{margin:12px 0 16px;max-height:170px;overflow-y:auto}
-.moex-x{position:absolute;top:8px;right:8px;z-index:3;width:34px;height:34px;border-radius:50%;border:0;background:var(--moex-ink);color:var(--moex-bg);font-size:1.1rem}
+.moex-x{position:absolute;top:8px;right:8px;z-index:3;width:34px;height:34px;border:0;background:var(--moex-ink);color:var(--moex-bg);font-size:1.1rem}
 .moex-mact{display:flex;gap:8px;flex-wrap:wrap}
 .moex-mact .moex-btn{flex:1 1 120px;font-size:.9rem}
 .moex-mbody h3{padding-right:30px}
 @media(max-width:520px){.moex-dialog{flex-direction:row;max-height:88vh}.moex-mimg{flex:0 0 38%}.moex-mbody{padding:14px 12px}.moex-mbody h3{font-size:1.5rem}.moex-by{font-size:.85rem}.moex-desc{font-size:.85rem;max-height:none;overflow:visible;margin:10px 0 12px}.moex-mact .moex-btn{flex:1 1 100%;max-width:none;font-size:.85rem;padding:9px 12px}}
-
 /* afterword + footer */
 .moex-after{margin:40px 0 20px}
-.moex-after details{background:var(--moex-paper);border:2px solid var(--moex-pink);border-radius:18px;box-shadow:var(--moex-shadow)}
-.moex-after summary{cursor:pointer;padding:16px 20px;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.5rem;color:var(--moex-rose)}
+.moex-after details{background:var(--moex-paper);border:2px solid var(--moex-pink);box-shadow:var(--moex-shadow)}
+.moex-after summary{cursor:pointer;padding:16px 20px;font-family:"Fraunces",serif;font-weight:700;font-size:1.5rem;color:var(--moex-rose)}
 .moex-after .moex-text{padding:0 20px 20px;max-height:300px;overflow-y:auto}
 .moex-footer{margin-top:30px;padding:14px 16px 84px;font-size:.9rem;line-height:1.45;text-align:center;background:var(--moex-hdbg);color:var(--moex-hdtext);border-top:3px double var(--moex-hdline)}
 .moex-header :focus-visible,.moex-footer :focus-visible{outline-color:#fff}
 .moex-footer a{color:var(--moex-blush);margin:0 8px;font-weight:800}
 .moex-footer p{margin:0 0 4px}
 .moex-footer p:last-child{margin:0}
-/* ticker, drifting hearts, back to top, swipe mode */
-.moex-ticker{overflow:hidden;background:var(--moex-tkbg);color:var(--moex-tktext);border-bottom:2px solid var(--moex-line)}
-.moex-track{display:flex;width:max-content;animation:moex-tick 30s linear infinite}
-.moex-track span{white-space:pre;padding:6px 0;font-weight:800;font-size:.85rem}
-@keyframes moex-tick{to{transform:translateX(-50%)}}
-.moex-drift{position:absolute;bottom:-24px;z-index:0;color:rgba(255,255,255,.3);pointer-events:none;animation:moex-rise linear infinite}
-@keyframes moex-rise{to{transform:translateY(-280px) rotate(25deg);opacity:0}}
 .moex-top{bottom:calc(76px + env(safe-area-inset-bottom,0px));width:44px;height:44px;font-size:1.1rem;display:none}
 .moex-top.moex-on{display:grid}
-.moex-bar button+button{margin-left:6px}
-.moex-note{margin:6px 0 0;font-size:.75rem;line-height:1.3;color:#8a8a8a;text-align:center}
-.moex-swbox{position:relative;width:100%;max-width:340px;background:var(--moex-paper);border:3px solid var(--moex-pink);border-radius:22px;padding:14px;text-align:center;animation:moex-pop .22s ease-out}
-.moex-swcard{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:var(--moex-blush);touch-action:pan-y;transition:transform .25s,opacity .25s}
+.moex-swbox{position:relative;width:100%;max-width:340px;background:var(--moex-paper);border:3px solid var(--moex-pink);padding:14px;text-align:center;animation:moex-pop .22s ease-out}
+.moex-swcard{position:relative;overflow:hidden;aspect-ratio:3/4;background:var(--moex-blush);touch-action:pan-y;transition:transform .25s,opacity .25s}
 .moex-swcard img,.moex-swcard .moex-ph{width:100%;height:100%;object-fit:cover;display:block}
 .moex-swcard.moex-l{transform:translateX(-120%) rotate(-12deg);opacity:0}
 .moex-swcard.moex-r{transform:translateX(120%) rotate(12deg);opacity:0}
 .moex-swend{padding:40px 12px;font-weight:700}
 .moex-swbtns{display:flex;justify-content:center;gap:18px;margin-top:12px}
-.moex-sbtn{width:56px;height:56px;padding:0;border-radius:50%;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font-size:1.5rem;font-weight:800}
+.moex-sbtn{width:56px;height:56px;padding:0;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font-size:1.5rem;font-weight:800}
 .moex-sbtn.moex-yes{background:var(--moex-pink);color:#fff}
 .moex-swhint{margin:8px 0 0;font-size:.8rem;color:var(--moex-soft)}
-.moex-deadline{display:none;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center;margin:-8px 0 20px;padding:10px 16px;border-radius:18px;background:var(--moex-hdbg);color:var(--moex-hdtext);font-weight:800;box-shadow:var(--moex-shadow)}
-.moex-deadline.moex-on{display:flex}
-.moex-dnum{font-family:"Cormorant Garamond",serif;font-size:2.2rem;line-height:1}
 /* custom background image */
 .moex-bgimg,.moex-bgveil{display:none;position:fixed;inset:0;width:100%;height:100%;z-index:-1}
 .moex-bgimg{object-fit:cover}
 .moex-bgveil{background:var(--moex-bg);opacity:var(--moex-veilop,.55)}
 .moex-hasbg .moex-bgimg,.moex-hasbg .moex-bgveil{display:block}
 /* love calculator */
-.moex-lovebox{margin:26px 0 0;background:var(--moex-paper);border:2px dashed var(--moex-pink);border-radius:18px;padding:18px 20px;text-align:center;box-shadow:var(--moex-shadow)}
-.moex-lovebox h2{font-family:"Cormorant Garamond",serif;margin:0 0 4px;color:var(--moex-rose);font-size:1.8rem}
+.moex-lovebox{margin:26px 0 0;background:var(--moex-paper);border:2px dashed var(--moex-pink);padding:18px 20px;text-align:center;box-shadow:var(--moex-shadow)}
+.moex-lovebox h2{font-family:"Fraunces",serif;margin:0 0 4px;color:var(--moex-rose);font-size:1.8rem}
 .moex-lovebox p{margin:0}
 .moex-lrow{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;margin:14px 0 6px}
 .moex-lnames{display:flex;align-items:center;gap:8px;flex:0 1 480px;min-width:0}
-.moex-lnames input{flex:1 1 0;min-width:0;max-width:230px;padding:10px 16px;border-radius:999px;border:2px solid var(--moex-pink);background:var(--moex-bg);color:var(--moex-ink);font:inherit}
+.moex-lnames input{flex:1 1 0;min-width:0;max-width:230px;padding:10px 16px;border:2px solid var(--moex-pink);background:var(--moex-bg);color:var(--moex-ink);font:inherit}
 .moex-lnames span{flex:none;color:var(--moex-pink);font-size:1.3rem}
 .moex-lrow .moex-draw{white-space:nowrap}
 @media(max-width:480px){.moex-lovebox{padding:16px 12px}.moex-lnames{flex-basis:100%;gap:6px}.moex-lnames input{padding:10px 12px}}
-.moex-pct{font-family:"Cormorant Garamond",serif;font-size:3.2rem;font-weight:700;color:var(--moex-rose);line-height:1.1}
+.moex-pct{font-family:"Fraunces",serif;font-size:3.2rem;font-weight:700;color:var(--moex-rose);line-height:1.1}
 .moex-lres .moex-meter{max-width:380px;margin:0 auto}
 .moex-lres .moex-meter i{transition:width 1s ease-out}
-/* round theme button, pagedoll, toast, stats, controls */
-.moex-mode{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;width:50px;height:50px;padding:0;border-radius:50%;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font-size:1.4rem;box-shadow:var(--moex-shadow);display:grid;place-items:center}
+.moex-mode{position:fixed;right:calc(14px + env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;width:50px;height:50px;padding:0;border:2px solid var(--moex-pink);background:var(--moex-paper);color:var(--moex-rose);font-size:1.4rem;box-shadow:var(--moex-shadow);display:grid;place-items:center}
 .moex-mode:hover{background:var(--moex-pink);color:#fff}
 .moex-doll{position:fixed;left:calc(10px + env(safe-area-inset-left,0px));top:calc(10px + env(safe-area-inset-top,0px));z-index:40;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:6px;pointer-events:none}
 .moex-doll>*{pointer-events:auto}
@@ -217,25 +241,45 @@ button{font:inherit;color:inherit;cursor:pointer}
 .moex-doll-btn{border:0;background:none;padding:0;animation:moex-float 3.4s ease-in-out infinite}
 .moex-doll-btn img{display:block;height:clamp(90px,18vw,180px);width:auto;max-width:30vw;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.3))}
 .moex-doll-ph{font-size:3.6rem}
-.moex-doll-x{position:absolute;top:0;left:0;width:18px;height:18px;border-radius:50%;border:0;background:var(--moex-ink);color:var(--moex-bg);font-size:.55rem;line-height:1;padding:0;display:grid;place-items:center}
+.moex-doll-x{position:absolute;top:0;left:0;width:18px;height:18px;border:0;background:var(--moex-ink);color:var(--moex-bg);font-size:.55rem;line-height:1;padding:0;display:grid;place-items:center}
 .moex-doll-x::after{content:"";position:absolute;inset:-8px}
 @keyframes moex-float{50%{transform:translateY(-8px)}}
-.moex-say{display:none;max-width:210px;background:var(--moex-paper);border:2px solid var(--moex-pink);border-radius:4px 16px 16px 16px;padding:8px 12px;font-size:.85rem;font-weight:700;box-shadow:var(--moex-shadow)}
+.moex-say{display:none;max-width:210px;background:var(--moex-paper);border:2px solid var(--moex-pink);padding:8px 12px;font-size:.85rem;font-weight:700;box-shadow:var(--moex-shadow)}
 .moex-say.moex-on{display:block}
-.moex-toast{position:fixed;left:50%;top:16px;z-index:60;transform:translate(-50%,-90px);background:var(--moex-pink);color:#fff;font-weight:800;padding:10px 22px;border-radius:999px;box-shadow:var(--moex-shadow);transition:transform .3s;max-width:92vw;text-align:center}
+.moex-toast{position:fixed;left:50%;top:16px;z-index:60;transform:translate(-50%,-90px);background:var(--moex-pink);color:#fff;font-weight:800;padding:10px 22px;box-shadow:var(--moex-shadow);transition:transform .3s;max-width:92vw;text-align:center}
 .moex-toast.moex-on{transform:translate(-50%,0)}
 .moex-gap{margin-top:16px}
 .moex-box ol{margin:0 0 .8em;padding-left:1.2em}
-.moex-stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:22px 0 0}
-.moex-stat{background:var(--moex-paper);border:2px dashed var(--moex-pink);border-radius:14px;padding:6px 18px;text-align:center;line-height:1.3;font-size:.85rem;color:var(--moex-soft)}
-.moex-stat b{font-family:"Cormorant Garamond",serif;font-size:1.7rem;color:var(--moex-rose)}
-.moex-ctl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:8px;font-weight:800;font-size:.9rem}
-.moex-ctl select{margin-left:4px;padding:6px 10px;border-radius:999px;border:2px solid var(--moex-line);background:var(--moex-paper);color:var(--moex-ink);font:inherit;max-width:60vw}
-.moex-new{position:absolute;top:10px;left:10px;z-index:2;background:var(--moex-pink);color:#fff;font-size:.7rem;font-weight:800;padding:2px 10px;border-radius:999px}
 .moex-meter{margin:12px 0 0;font-size:.85rem;font-weight:700}
-.moex-meter div{height:12px;border-radius:999px;background:var(--moex-blush);overflow:hidden;margin:4px 0}
+.moex-meter div{height:12px;background:var(--moex-blush);overflow:hidden;margin:4px 0}
 .moex-meter i{display:block;height:100%;background:linear-gradient(90deg,var(--moex-pink),var(--moex-rose))}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* overrides */
+.moex-dialog,.moex-swbox{border:2px solid var(--moex-bd);box-shadow:8px 8px 0 var(--moex-pink)}
+.moex-swcard{border:2px solid var(--moex-bd)}
+.moex-swcard .moex-info{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 12px;background:linear-gradient(transparent,rgba(20,8,16,.9));color:#fff;text-align:left}
+.moex-swcard .moex-cr{color:#fbd5e0}
+.moex-swcard .moex-tag{background:rgba(255,255,255,.18);border-color:transparent}
+.moex-info h3{white-space:normal}
+.moex-swcard .moex-info h3{font-size:1.5rem}
+.moex-sbtn{width:60px;height:60px;border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);box-shadow:3px 3px 0 var(--moex-sh)}
+.moex-sbtn.moex-yes{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-x,.moex-doll-x{background:var(--moex-ink);color:var(--moex-bg)}
+.moex-mbody h3,.moex-pct{font-family:"Fraunces",serif}
+.moex-dialog .moex-tag{background:none;color:var(--moex-rose)}
+.moex-lovebox{margin:0 0 56px;padding:24px;background:var(--moex-paper);border:2px solid var(--moex-bd);box-shadow:var(--moex-shadow)}
+.moex-lovebox h2{font-weight:800}
+.moex-lnames input{border:2px solid var(--moex-bd);background:var(--moex-bg);color:var(--moex-ink)}
+.moex-after details{border:2px solid var(--moex-bd)}
+.moex-footer{border-top:2px solid var(--moex-hdline)}
+.moex-footer a{color:var(--moex-hdtext)}
+.moex-mode{border:2px solid var(--moex-bd);background:var(--moex-paper);color:var(--moex-ink);box-shadow:3px 3px 0 var(--moex-sh)}
+.moex-mode:hover{background:var(--moex-pink);color:var(--moex-onpink)}
+.moex-toast{background:var(--moex-pink);color:var(--moex-onpink);border:2px solid var(--moex-bd)}
+.moex-say{border:2px solid var(--moex-bd)}
+.moex-doll{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));flex-direction:column}
+.moex-doll-btn img{height:clamp(70px,12vw,130px)}
+.moex-meter div{background:var(--moex-blush)}
 </style>
 </head>
 <body>
@@ -243,65 +287,71 @@ button{font:inherit;color:inherit;cursor:pointer}
 <img class="moex-bgimg" id="moex-bgimg" alt="" referrerpolicy="no-referrer">
 <div class="moex-bgveil" aria-hidden="true"></div>
 
-<header class="moex-header" id="moex-top">
-  <div class="moex-wrap">
-    <p class="moex-eyebrow">✦ #MixsedMatch open collab ✦</p>
-    <h1 class="moex-title"><span class="moex-t1">Cupid’s</span><span class="moex-t2">Book of Fate</span></h1>
-    <svg class="moex-flourish" viewBox="0 0 260 24" aria-hidden="true"><path d="M6 12H100M160 12H254" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity=".7"/><path d="M130 22C118 14 113 10 113 6c0-3 2.500-4.800 5.500-4.800C122 1.200 127 3.500 130 7c3-3.500 8-5.800 11.500-5.800 3 0 5.500 1.800 5.500 4.800 0 4-5 8-17 16z" fill="currentColor"/><path d="M108 12l3-3 3 3-3 3zM146 12l3-3 3 3-3 3z" fill="currentColor" opacity=".7"/></svg>
-    <p class="moex-tagline">Matches nobody planned. Hearts that worked anyway.</p>
-    <div class="moex-searchrow">
-      <div class="moex-search" role="search">
-        <input id="moex-q" type="search" placeholder="Bot, creator or trope" aria-label="Search bots">
-        <span aria-hidden="true">♡</span>
-      </div>
-      <button class="moex-burger" id="moex-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="moex-menu"><span></span><span></span><span></span></button>
-    </div>
+<header class="moex-nav" id="moex-top">
+  <div class="moex-wrap moex-navin">
+    <a class="moex-logo" href="#moex-top"><i aria-hidden="true">♥</i><span>Book of <em>Fate</em></span></a>
     <nav class="moex-menu" id="moex-menu" aria-label="Menu">
       <a href="#moex-lore">Lore</a>
       <a href="#moex-opposites">Opposites</a>
       <a href="#moex-join">Join</a>
+      <a href="#moex-bots">Matches</a>
       <a href="#moex-love">Calculator</a>
-      <a href="#moex-bots">Bots</a>
       <a href="#moex-after" id="moex-afterlink">Afterword</a>
       <a href="#moex-bots" id="moex-favlink">♥ Saved (0)</a>
     </nav>
+    <button class="moex-navcta" type="button" data-go="swipe">♥ Swipe mode</button>
+    <button class="moex-burger" id="moex-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="moex-menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
+<section class="moex-hero">
+  <div class="moex-wrap moex-heroin">
+    <div>
+      <p class="moex-eyebrow">#MixsedMatch · open collab</p>
+      <h1 class="moex-title">Cupid’s <em>Book of Fate</em></h1>
+      <p class="moex-tagline">Matches nobody planned. Hearts that worked anyway.</p>
+      <div class="moex-deadline" id="moex-deadline"></div>
+      <div class="moex-heroact">
+        <button class="moex-btn moex-fill moex-lg" type="button" data-go="swipe">♥ Start swiping</button>
+        <a class="moex-btn moex-lg" href="#moex-bots">Browse profiles</a>
+        <a class="moex-btn moex-lg" href="#moex-join">Join as creator</a>
+      </div>
+      <div class="moex-stats" id="moex-stats"></div>
+    </div>
+    <div class="moex-banner" id="moex-banner"><b>#MixsedMatch</b></div>
+  </div>
+</section>
+
 <div class="moex-ticker" aria-hidden="true"><div class="moex-track" id="moex-track"></div></div>
 
-<main class="moex-wrap">
-  <div class="moex-banner" id="moex-banner"><b>#MixsedMatch</b></div>
-  <div class="moex-deadline" id="moex-deadline"></div>
-  <div class="moex-pair moex-quick">
-    <a class="moex-btn moex-fill" href="#moex-bots">♥ Browse bots</a>
-    <a class="moex-btn" href="#moex-join">Join as creator</a>
-  </div>
+<main class="moex-wrap moex-main">
 
-  <section class="moex-dropsect" id="moex-lore" aria-labelledby="moex-lore-h">
-   <details class="moex-drop">
-    <summary>
-      <h2 class="moex-sect" id="moex-lore-h">The Lore</h2>
-      <span class="moex-chev" aria-hidden="true">♥</span>
-    </summary>
-    <div class="moex-box">
+<section class="moex-cta">
+    <a class="moex-big" data-link="tag" href="https://janitorai.com/search?search=mixsedmatch" target="_blank" rel="noopener">#MixsedMatch</a>
+    <div class="moex-pair">
+      <a class="moex-btn" data-link="jai" href="https://janitorai.com/profiles/46d4fda8-565e-4384-bc2d-e5831a4397f7_profile-of-moexran" target="_blank" rel="noopener">My JAI profile</a>
+      <a class="moex-btn" data-link="server" href="https://discord.gg/ttycJtNF3E" target="_blank" rel="noopener">My server (18+)</a>
+    </div>
+  </section>
+
+  <section class="moex-paper" id="moex-about" aria-label="About the collab">
+    <div class="moex-tabs" role="tablist" aria-label="About the collab">
+      <button class="moex-tab" role="tab" type="button" data-tab="moex-lore" aria-selected="true">The Lore</button>
+      <button class="moex-tab" role="tab" type="button" data-tab="moex-opposites" aria-selected="false">Opposites Attract</button>
+      <button class="moex-tab" role="tab" type="button" data-tab="moex-join" aria-selected="false">How to join</button>
+    </div>
+    <div class="moex-sheet">
+      <section class="moex-pane moex-on" id="moex-lore" role="tabpanel" aria-labelledby="moex-lore-h">
+        <h2 class="moex-sect" id="moex-lore-h">The Lore</h2>
     <p>One lazy afternoon in heaven, Moe the cupid was busy lounging around when she accidentally knocked over the Book of Fates. Papers were everywhere! And in her panic she shoved them back in any order... Accidentally scrambling the soulmates. Whoops!</p>
     <p>Now people who were never supposed to cross paths are now inexplicably tied together. Enemies? Soulmates. Rivals? Lovers. Complete opposites? Well, let's see how that goes.</p>
     <p>So why <b>MixsedMatch</b>? It’s a mash-up of <b>Mixed</b> and <b>Missed</b>: soulmates that got mixed up, and matches fate completely missed.</p>
     <p><i>If fate says they shouldn't be together, that's probably exactly what we're looking for.</i></p>
     <p>The open collab is for Janitor AI creators who want to play with those scrambled pairings. Make a bot with an “opposites attract” trope where the couple was never meant to work, but did. Tag it <b>#MixsedMatch</b> and swipe through the matches below.</p>
     <p><i><b>Note:</b> To be featured on the site, a bot must use the tag, include the banner in its source code, and be promoted in Velvet Hour.</i></p>
-    </div>
-   </details>
-  </section>
-
-  <section class="moex-dropsect" id="moex-opposites" aria-labelledby="moex-opp-h">
-   <details class="moex-drop">
-    <summary>
-      <h2 class="moex-sect" id="moex-opp-h">“Opposites Attract”</h2>
-      <span class="moex-chev" aria-hidden="true">♥</span>
-    </summary>
-    <div class="moex-box">
+      </section>
+      <section class="moex-pane" id="moex-opposites" role="tabpanel" aria-labelledby="moex-opp-h">
+        <h2 class="moex-sect" id="moex-opp-h">“Opposites Attract”</h2>
       <p>Here, <b>Opposites Attract</b> is an <b>umbrella term</b>. It doesn’t only mean “the quiet one and the loud one.” It covers any pairing where the two people are on different sides of something, and fate put them together anyway.</p>
       <p><i>Every bot in the collab is <b>Opposites Attract</b>, so when you submit, use your “main trope” spot for the specific dynamic (like Enemies to lovers) instead.</i></p>
       <p>Some examples of what fits under it:</p>
@@ -315,17 +365,9 @@ button{font:inherit;color:inherit;cursor:pointer}
       </ul>
       <p><b>Other ideas:</b> Rich x Poor, Villain x Hero, Troublemaker x Model student, Paparazzi x Celebrity, Police x Criminal, Human x Ghost/Supernatural, Werewolf x Vampire, Player x Virgin, Popular x Nerd, Emo x Bimbo, Royalty x Civilian, Exes/ Toxic Exes, Con artist x Naive, Cynical x Optimistic, Fire x Water, Emotional x Stoic, Tomboy x Girly, Smart x Airhead, Professor x Student, and so many more!</p>
       <p>That’s not the full list, so if your pair were never meant to work, they probably belong here.</p>
-    </div>
-   </details>
-  </section>
-
-  <section class="moex-dropsect" id="moex-join" aria-labelledby="moex-join-h">
-   <details class="moex-drop">
-    <summary>
-      <h2 class="moex-sect" id="moex-join-h">How do I join?</h2>
-      <span class="moex-chev" aria-hidden="true">♥</span>
-    </summary>
-    <div class="moex-box">
+      </section>
+      <section class="moex-pane" id="moex-join" role="tabpanel" aria-labelledby="moex-join-h">
+        <h2 class="moex-sect" id="moex-join-h">How do I join?</h2>
     <p>No lorebook, no complicated requirements, and no need to join a server to take part! This is an <b>open collab</b>, and everyone is welcome to participate.</p>
     <p>The main theme is <b>Opposites Attract</b>.</p>
     <p>Posting is open from <b>February 14th - August 14th 2027</b>.</p>
@@ -354,19 +396,34 @@ button{font:inherit;color:inherit;cursor:pointer}
       </li>
     </ol>
     <a class="moex-btn" data-link="join" href="https://discord.gg/ttycJtNF3E" target="_blank" rel="noopener">Promote in Velvet Hour (18+)</a>
-    </div>
-   </details>
-  </section>
-
-  <section class="moex-cta">
-    <a class="moex-big" data-link="tag" href="https://janitorai.com/search?search=mixsedmatch" target="_blank" rel="noopener">#MixsedMatch</a>
-    <div class="moex-pair">
-      <a class="moex-btn" data-link="jai" href="https://janitorai.com/profiles/46d4fda8-565e-4384-bc2d-e5831a4397f7_profile-of-moexran" target="_blank" rel="noopener">My JAI profile</a>
-      <a class="moex-btn" data-link="server" href="https://discord.gg/ttycJtNF3E" target="_blank" rel="noopener">My server (18+)</a>
+      </section>
     </div>
   </section>
 
-  <div class="moex-stats" id="moex-stats"></div>
+  <section id="moex-bots" aria-labelledby="moex-bots-h">
+    <div class="moex-bar">
+      <h2 id="moex-bots-h">The Matches</h2>
+      <p class="moex-count" id="moex-count" aria-live="polite"></p>
+    </div>
+    <div class="moex-actions">
+      <button class="moex-act moex-act-main" id="moex-swipe" type="button">
+        <span class="ic" aria-hidden="true">♥</span>
+        <span><span class="kick">Start here</span><b>Swipe mode</b><small>Browse like a dating app. Swipe right to save a match, left to pass.</small></span>
+        <span class="go" aria-hidden="true">→</span>
+      </button>
+      <button class="moex-act moex-act-alt" id="moex-draw" type="button">
+        <span class="ic" aria-hidden="true">♡</span>
+        <span><b>Draw a fate</b><small>Let the Book pick someone for you.</small></span>
+      </button>
+    </div>
+    <div class="moex-filters">
+      <div class="moex-search" role="search"><input id="moex-q" type="search" placeholder="Search bot, creator or trope" aria-label="Search bots"><span aria-hidden="true">♡</span></div>
+      <label>Trope <select id="moex-trope"></select></label>
+      <label>Sort <select id="moex-sort"><option value="added">Cupid’s order</option><option value="az">A to Z</option><option value="rand">Shuffle</option></select></label>
+    </div>
+    <div class="moex-cats" id="moex-cats" role="group" aria-label="Categories"></div>
+    <div class="moex-grid" id="moex-grid"></div>
+  </section>
 
   <section class="moex-lovebox" id="moex-love" aria-labelledby="moex-love-h">
     <h2 id="moex-love-h">Love calculator</h2>
@@ -380,20 +437,6 @@ button{font:inherit;color:inherit;cursor:pointer}
       <button class="moex-draw" id="moex-calc" type="button">Calculate</button>
     </div>
     <div class="moex-lres" id="moex-lres" aria-live="polite"></div>
-  </section>
-
-  <section id="moex-bots" aria-labelledby="moex-bots-h">
-    <div class="moex-bar">
-      <h2 id="moex-bots-h">The Matches</h2>
-      <div><button class="moex-draw" id="moex-draw" type="button">♡ Draw a fate</button><button class="moex-draw" id="moex-swipe" type="button">♥ Swipe mode</button><p class="moex-note">(!) Try the swipe mode for dating app experience!</p></div>
-    </div>
-    <div class="moex-cats" id="moex-cats" role="group" aria-label="Categories"></div>
-    <div class="moex-ctl">
-      <label>Trope <select id="moex-trope"></select></label>
-      <label>Sort <select id="moex-sort"><option value="added">Cupid’s order</option><option value="az">A to Z</option><option value="rand">Shuffle</option></select></label>
-    </div>
-    <p class="moex-count" id="moex-count" aria-live="polite"></p>
-    <div class="moex-grid" id="moex-grid"></div>
   </section>
 
   <section class="moex-after" id="moex-after" hidden>
@@ -522,7 +565,7 @@ function render(){
   if(!list.length){g.innerHTML='<p class="moex-empty">'+(cat==="fav"&&!favs.length?"No favorites yet. Tap the heart on a card to save it here.":"No matches found. Try another search or category.")+'</p>';g.scrollTop=0;fitGrid();return}
   g.innerHTML=list.map(function(b){
     return '<article class="moex-card">'+(b.isNew?'<span class="moex-new">New</span>':'')+'<button class="moex-open" type="button" data-open="'+b.id+'" aria-label="Open '+esc(b.name)+'">'+imgHtml(b)+
-    '<div class="moex-info"><h3>'+esc(b.name)+'</h3><span class="moex-cr">'+esc(creatorLabel(b))+'</span><div class="moex-tags">'+b.tags.map(function(t){return '<span class="moex-tag">'+esc(t)+'</span>'}).join("")+'</div></div></button>'+
+    '<div class="moex-info"><h3>'+esc(b.name)+'</h3><span class="moex-cr">'+esc(creatorLabel(b))+'</span>'+(b.fate==null?'':'<span class="moex-fit">Fate says '+(+b.fate||0)+'%</span>')+'<div class="moex-tags">'+b.tags.map(function(t){return '<span class="moex-tag">'+esc(t)+'</span>'}).join("")+'</div></div></button>'+
     '<button class="moex-heart" type="button" data-fav="'+b.id+'" aria-pressed="'+isFav(b.id)+'" aria-label="Favorite '+esc(b.name)+'">'+(isFav(b.id)?"♥":"♡")+'</button></article>';
   }).join("");
   g.scrollTop=0;fitGrid();
@@ -582,7 +625,7 @@ function sorted(l){var m=$("moex-sort").value;
   return l}
 function stat(n,l){return '<div class="moex-stat"><b>'+n+'</b><br>'+l+'</div>'}
 function updateStats(){var c={};MOEX_BOTS.forEach(function(b){c[norm(b.creator)]=1});
-  $("moex-stats").innerHTML=stat(MOEX_BOTS.length,"bots")+stat(Object.keys(c).length,"creators")+stat(favs.length,"your matches");
+  $("moex-stats").innerHTML=stat(MOEX_BOTS.length,"profiles")+stat(Object.keys(c).length,"creators")+stat(favs.length,"your matches");
   $("moex-favlink").textContent="♥ Saved ("+favs.length+")"}
 var tg={};MOEX_BOTS.forEach(function(b){var k=norm(b.trope);if(k&&!tg[k])tg[k]=String(b.trope).replace(/\s+/g," ").trim()});
 $("moex-trope").innerHTML='<option value="">All tropes</option>'+Object.keys(tg).sort().map(function(k){return '<option value="'+esc(k)+'">'+esc(tg[k])+'</option>'}).join("");
@@ -621,9 +664,6 @@ $("moex-calc").addEventListener("click",calcLove);
 /* ticker */
 (function(){var it=MOEX_SETTINGS.ticker||[],t=$("moex-track");if(!it.length){t.parentNode.style.display="none";return}
   var h="<span>"+it.map(esc).join("  ♥  ")+"  ♥  </span>";t.innerHTML=h+h})();
-/* drifting hearts in the header */
-(function(){var h=document.querySelector(".moex-header");for(var i=0;i<10;i++){var e=document.createElement("span");e.className="moex-drift";e.setAttribute("aria-hidden","true");e.textContent="♥";
-  e.style.cssText="left:"+(Math.random()*96).toFixed(1)+"%;font-size:"+(12+Math.random()*16).toFixed(0)+"px;animation-duration:"+(7+Math.random()*7).toFixed(1)+"s;animation-delay:-"+(Math.random()*10).toFixed(1)+"s";h.appendChild(e)}})();
 /* back to top */
 window.addEventListener("scroll",function(){$("moex-top-btn").classList.toggle("moex-on",window.scrollY>500)},{passive:true});
 $("moex-top-btn").addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"})});
@@ -673,7 +713,11 @@ renderCats();render();
 })();
 
 /* dropdowns: menu links and buttons that point at a section open its dropdown first */
-function openDrop(id){var s=id&&document.getElementById(id),d=s&&s.querySelector("details");if(d)d.open=true}
+function openDrop(id){var p=id&&document.getElementById(id);if(!p||!p.classList.contains("moex-pane"))return;
+  document.querySelectorAll(".moex-pane").forEach(function(x){x.classList.toggle("moex-on",x===p)});var sh=document.querySelector(".moex-sheet");if(sh)sh.scrollTop=0;
+  document.querySelectorAll(".moex-tab").forEach(function(t){t.setAttribute("aria-selected",t.dataset.tab===id?"true":"false")})}
+document.querySelectorAll(".moex-tab").forEach(function(t){t.addEventListener("click",function(){openDrop(t.dataset.tab)})});
+document.querySelectorAll("[data-go=swipe]").forEach(function(b){b.addEventListener("click",function(){$("moex-swipe").click()})});
 document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener("click",function(){openDrop(a.getAttribute("href").slice(1))})});
 window.addEventListener("hashchange",function(){openDrop(location.hash.slice(1))});
 openDrop(location.hash.slice(1));
